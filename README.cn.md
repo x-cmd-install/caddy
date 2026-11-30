@@ -48,22 +48,22 @@ x install caddy
 
 ## 流行度
 
-- **Star**: 79,693 · **Fork**: 5,357 · **开放 issue**: 4,756 · **贡献者**: 494
+- **Star**: 79,730 · **Fork**: 5,362 · **开放 issue**: 4,756 · **贡献者**: 494
 
 ## 累计统计
 
-- **发布数**: 140 · **已合并 PR**: 2599 · **开放 PR**: 95 · **已关闭 issue**: 4538 · **开放 issue**: 218 · **提交数**: 2894
+- **发布数**: 140 · **已合并 PR**: 2599 · **开放 PR**: 101 · **已关闭 issue**: 4538 · **开放 issue**: 218 · **提交数**: 2894
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-30 | 2 | 52 | 35 | 19 | 22 | 99 |
-| last60d | 2026-09-30 | 4 | 132 | 53 | 78 | 40 | 190 |
-| 90d | 2026-08-31 | 4 | 171 | 60 | 101 | 46 | 230 |
-| last180d | 2026-06-02 | 5 | 253 | 69 | 148 | 51 | 305 |
-| 360d | 2025-12-04 | 10 | 398 | 81 | 273 | 68 | 493 |
-| last720d | 2024-12-09 | 19 | 582 | 93 | 575 | 133 | 736 |
+| 30d | 2026-10-31 | 2 | 51 | 40 | 19 | 22 | 53 |
+| last60d | 2026-10-01 | 4 | 132 | 59 | 76 | 40 | 159 |
+| 90d | 2026-09-01 | 4 | 171 | 66 | 101 | 46 | 217 |
+| last180d | 2026-06-03 | 5 | 253 | 75 | 146 | 51 | 298 |
+| 360d | 2025-12-05 | 9 | 397 | 87 | 272 | 68 | 487 |
+| last720d | 2024-12-10 | 19 | 580 | 99 | 573 | 133 | 736 |
 
 ## Release 资产
 
@@ -199,25 +199,6 @@ x install caddy
 | [caddy_2.11.9_windows_arm64.zip](https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_arm64.zip) | 15.7 MiB | `native/win/arm64` |
 | [caddy_2.11.9_windows_arm64.zip.sig](https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_arm64.zip.sig) | 96 B | `native/win/arm64` |
 
-## 发行版状态
-
-在 [repology.org](https://repology.org/project/caddy) 上共有 **133** 个发行版报告此项目。**32** 个 ✅ 已是最新上游版本，**82** 个 ⚠️ 使用旧版本。
-
-| 发行版 | 版本 | 状态 |
-|--------|------|------|
-| Debian unstable | `2.11.4` | ⚠️ outdated |
-| Debian 14 | `2.11.4` | ⚠️ outdated |
-| Debian 13 | `2.6.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.6.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
-| Arch | `2.11.7` | ⚠️ outdated |
-| Homebrew | `2.11.9` | ✅ latest |
-| Fedora rawhide | `2.11.9` | ✅ latest |
-| Nix unstable | `2.11.9` | ✅ latest |
-| Void | `2.11.4` | ⚠️ outdated |
-| Alpine edge | `2.11.9` | ✅ latest |
-| openSUSE Tumbleweed | `2.11.4` | ⚠️ outdated |
-
 ## 改进这些数据
 
 caddy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) 索引维护——这是一份由 x-cmd 在安装时读取的精选 YAML 包列表。如果 `caddy` 缺失、过期，或安装行为有问题，欢迎在该 repo 提 issue 或 PR：
@@ -227,4 +208,4 @@ caddy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261129.yml` · 2026-11-29T06:51:15Z._
+_数据快照: `data/card/261130.yml` · 2026-11-30T07:36:12Z._
