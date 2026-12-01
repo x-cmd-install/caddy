@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 79,730 · **Forks**: 5,362 · **Open issues**: 4,756 · **Contributors**: 494
+- **Stars**: 79,810 · **Forks**: 5,366 · **Open issues**: 4,759 · **Contributors**: 494
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 2599 · **Open PRs**: 101 · **Closed issues**: 4538 · **Open issues**: 218 · **Commits**: 2894
+- **Releases**: 140 · **Merged PRs**: 2599 · **Open PRs**: 106 · **Closed issues**: 4538 · **Open issues**: 221 · **Commits**: 2894
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-31 | 2 | 51 | 40 | 19 | 22 | 53 |
-| last60d | 2026-10-01 | 4 | 132 | 59 | 76 | 40 | 159 |
-| 90d | 2026-09-01 | 4 | 171 | 66 | 101 | 46 | 217 |
-| last180d | 2026-06-03 | 5 | 253 | 75 | 146 | 51 | 298 |
-| 360d | 2025-12-05 | 9 | 397 | 87 | 272 | 68 | 487 |
-| last720d | 2024-12-10 | 19 | 580 | 99 | 573 | 133 | 736 |
+| 30d | 2026-11-01 | 2 | 39 | 45 | 19 | 25 | 53 |
+| last60d | 2026-10-02 | 3 | 130 | 63 | 72 | 43 | 159 |
+| 90d | 2026-09-02 | 4 | 169 | 71 | 100 | 48 | 217 |
+| last180d | 2026-06-04 | 4 | 252 | 80 | 145 | 54 | 298 |
+| 360d | 2025-12-06 | 9 | 396 | 92 | 272 | 71 | 487 |
+| last720d | 2024-12-11 | 19 | 580 | 104 | 571 | 135 | 733 |
 
 ## Release assets
 
@@ -199,6 +199,25 @@ Lowest-scoring checks:
 | [caddy_2.11.9_windows_arm64.zip](https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_arm64.zip) | 15.7 MiB | `native/win/arm64` |
 | [caddy_2.11.9_windows_arm64.zip.sig](https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_arm64.zip.sig) | 96 B | `native/win/arm64` |
 
+## Distribution status
+
+Reported by **130** distros on [repology.org](https://repology.org/project/caddy). **34** are ✅ on the latest upstream release, **77** are ⚠️ on an older version.
+
+| Distro | Version | Status |
+|--------|---------|--------|
+| Debian unstable | `2.11.4` | ⚠️ outdated |
+| Debian 14 | `2.11.4` | ⚠️ outdated |
+| Debian 13 | `2.6.2` | ⚠️ outdated |
+| Ubuntu 26.04 LTS | `2.6.2` | ⚠️ outdated |
+| Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
+| Arch | `2.11.7` | ⚠️ outdated |
+| Homebrew | `2.11.9` | ✅ latest |
+| Fedora rawhide | `2.11.9` | ✅ latest |
+| Nix unstable | `2.11.9` | ✅ latest |
+| Void | `2.11.4` | ⚠️ outdated |
+| Alpine edge | `2.11.9` | ✅ latest |
+| openSUSE Tumbleweed | `2.11.4` | ⚠️ outdated |
+
 ## Improve this data
 
 Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `caddy` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -208,4 +227,4 @@ Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261130.yml` · 2026-11-30T07:36:11Z._
+_Snapshot: `data/card/261201.yml` · 2026-12-01T15:30:44Z._
