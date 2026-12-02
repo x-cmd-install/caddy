@@ -14,11 +14,11 @@ x install caddy
 
 ## Code insight
 
-Total: **106,592** lines of code across **439** files in the top 5 languages.
+Total: **106,614** lines of code across **439** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 101,749 | 24,413 | 13,655 | 429 |
+| Go | 101,771 | 24,414 | 13,658 | 429 |
 | Css | 2,827 | 9 | 0 | 1 |
 | Html | 1,995 | 38 | 47 | 4 |
 | Bitbake | 14 | 5 | 3 | 2 |
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.11.9` (2026-11-05)
-- **Last commit**: 2026-11-24
+- **Last commit**: 2026-12-02
 - **Assets in release**: 129
 
 ## Popularity
 
-- **Stars**: 79,810 · **Forks**: 5,366 · **Open issues**: 4,759 · **Contributors**: 494
+- **Stars**: 79,870 · **Forks**: 5,374 · **Open issues**: 4,759 · **Contributors**: 493
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 2599 · **Open PRs**: 106 · **Closed issues**: 4538 · **Open issues**: 221 · **Commits**: 2894
+- **Releases**: 140 · **Merged PRs**: 2600 · **Open PRs**: 110 · **Closed issues**: 4537 · **Open issues**: 222 · **Commits**: 2895
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-01 | 2 | 39 | 45 | 19 | 25 | 53 |
-| last60d | 2026-10-02 | 3 | 130 | 63 | 72 | 43 | 159 |
-| 90d | 2026-09-02 | 4 | 169 | 71 | 100 | 48 | 217 |
-| last180d | 2026-06-04 | 4 | 252 | 80 | 145 | 54 | 298 |
-| 360d | 2025-12-06 | 9 | 396 | 92 | 272 | 71 | 487 |
-| last720d | 2024-12-11 | 19 | 580 | 104 | 571 | 135 | 733 |
+| 30d | 2026-11-02 | 2 | 38 | 48 | 18 | 26 | 54 |
+| last60d | 2026-10-03 | 3 | 124 | 66 | 68 | 44 | 160 |
+| 90d | 2026-09-03 | 4 | 170 | 75 | 100 | 49 | 218 |
+| last180d | 2026-06-05 | 4 | 253 | 84 | 145 | 55 | 299 |
+| 360d | 2025-12-07 | 9 | 397 | 96 | 272 | 72 | 488 |
+| last720d | 2024-12-12 | 19 | 581 | 108 | 571 | 136 | 732 |
 
 ## Release assets
 
@@ -227,4 +227,4 @@ Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261201.yml` · 2026-12-01T15:30:44Z._
+_Snapshot: `data/card/261202.yml` · 2026-12-02T21:06:36Z._
