@@ -30,7 +30,7 @@ x install caddy
 
 评分最低的几项:
 
-- **Code-Review** (1/10) — Found 5/30 approved changesets -- score normalized to 1
+- **Code-Review** (2/10) — Found 6/30 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
@@ -48,22 +48,22 @@ x install caddy
 
 ## 流行度
 
-- **Star**: 79,924 · **Fork**: 5,392 · **开放 issue**: 4,762 · **贡献者**: 493
+- **Star**: 79,985 · **Fork**: 5,403 · **开放 issue**: 4,768 · **贡献者**: 493
 
 ## 累计统计
 
-- **发布数**: 140 · **已合并 PR**: 2600 · **开放 PR**: 116 · **已关闭 issue**: 4538 · **开放 issue**: 224 · **提交数**: 2895
+- **发布数**: 140 · **已合并 PR**: 2600 · **开放 PR**: 122 · **已关闭 issue**: 4538 · **开放 issue**: 230 · **提交数**: 2895
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 26 | 53 | 14 | 27 | 54 |
-| last60d | 2026-10-05 | 2 | 113 | 70 | 66 | 44 | 160 |
-| 90d | 2026-09-05 | 4 | 168 | 81 | 98 | 51 | 218 |
-| last180d | 2026-06-07 | 4 | 249 | 90 | 143 | 57 | 299 |
-| 360d | 2025-12-09 | 9 | 396 | 102 | 271 | 74 | 488 |
-| last720d | 2024-12-14 | 19 | 581 | 114 | 572 | 138 | 731 |
+| 30d | 2026-11-05 | 1 | 23 | 59 | 11 | 33 | 54 |
+| last60d | 2026-10-06 | 2 | 108 | 76 | 63 | 50 | 160 |
+| 90d | 2026-09-06 | 4 | 166 | 87 | 97 | 57 | 218 |
+| last180d | 2026-06-08 | 4 | 248 | 96 | 143 | 63 | 299 |
+| 360d | 2025-12-10 | 9 | 395 | 108 | 269 | 80 | 488 |
+| last720d | 2024-12-15 | 19 | 581 | 120 | 572 | 144 | 731 |
 
 ## Release 资产
 
@@ -208,4 +208,4 @@ caddy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261204.yml` · 2026-12-04T00:45:19Z._
+_数据快照: `data/card/261205.yml` · 2026-12-05T07:07:48Z._

@@ -30,7 +30,7 @@ Overall score: **8.4 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (1/10) — Found 5/30 approved changesets -- score normalized to 1
+- **Code-Review** (2/10) — Found 6/30 approved changesets -- score normalized to 2
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 79,924 · **Forks**: 5,392 · **Open issues**: 4,762 · **Contributors**: 493
+- **Stars**: 79,985 · **Forks**: 5,403 · **Open issues**: 4,768 · **Contributors**: 493
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 2600 · **Open PRs**: 116 · **Closed issues**: 4538 · **Open issues**: 224 · **Commits**: 2895
+- **Releases**: 140 · **Merged PRs**: 2600 · **Open PRs**: 122 · **Closed issues**: 4538 · **Open issues**: 230 · **Commits**: 2895
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-04 | 2 | 26 | 53 | 14 | 27 | 54 |
-| last60d | 2026-10-05 | 2 | 113 | 70 | 66 | 44 | 160 |
-| 90d | 2026-09-05 | 4 | 168 | 81 | 98 | 51 | 218 |
-| last180d | 2026-06-07 | 4 | 249 | 90 | 143 | 57 | 299 |
-| 360d | 2025-12-09 | 9 | 396 | 102 | 271 | 74 | 488 |
-| last720d | 2024-12-14 | 19 | 581 | 114 | 572 | 138 | 731 |
+| 30d | 2026-11-05 | 1 | 23 | 59 | 11 | 33 | 54 |
+| last60d | 2026-10-06 | 2 | 108 | 76 | 63 | 50 | 160 |
+| 90d | 2026-09-06 | 4 | 166 | 87 | 97 | 57 | 218 |
+| last180d | 2026-06-08 | 4 | 248 | 96 | 143 | 63 | 299 |
+| 360d | 2025-12-10 | 9 | 395 | 108 | 269 | 80 | 488 |
+| last720d | 2024-12-15 | 19 | 581 | 120 | 572 | 144 | 731 |
 
 ## Release assets
 
@@ -208,4 +208,4 @@ Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261204.yml` · 2026-12-04T00:45:18Z._
+_Snapshot: `data/card/261205.yml` · 2026-12-05T07:07:48Z._
