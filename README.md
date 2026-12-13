@@ -48,22 +48,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 80,129 · **Forks**: 5,421 · **Open issues**: 4,774 · **Contributors**: 493
+- **Stars**: 80,147 · **Forks**: 5,426 · **Open issues**: 4,776 · **Contributors**: 493
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 2600 · **Open PRs**: 134 · **Closed issues**: 4540 · **Open issues**: 234 · **Commits**: 2895
+- **Releases**: 140 · **Merged PRs**: 2600 · **Open PRs**: 136 · **Closed issues**: 4540 · **Open issues**: 236 · **Commits**: 2895
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-12 | 0 | 3 | 67 | 7 | 34 | 6 |
-| last60d | 2026-10-13 | 2 | 88 | 81 | 48 | 51 | 131 |
-| 90d | 2026-09-13 | 4 | 154 | 98 | 96 | 60 | 211 |
-| last180d | 2026-06-15 | 4 | 244 | 108 | 140 | 67 | 290 |
-| 360d | 2025-12-17 | 9 | 393 | 119 | 267 | 84 | 483 |
-| last720d | 2024-12-22 | 19 | 580 | 132 | 572 | 148 | 724 |
+| 30d | 2026-11-13 | 0 | 3 | 68 | 7 | 36 | 2 |
+| last60d | 2026-10-14 | 2 | 86 | 83 | 46 | 53 | 115 |
+| 90d | 2026-09-14 | 4 | 152 | 100 | 96 | 62 | 204 |
+| last180d | 2026-06-16 | 4 | 244 | 110 | 140 | 69 | 280 |
+| 360d | 2025-12-18 | 9 | 393 | 121 | 267 | 86 | 482 |
+| last720d | 2024-12-23 | 19 | 580 | 134 | 572 | 150 | 724 |
 
 ## Release assets
 
@@ -208,4 +208,4 @@ Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261212.yml` · 2026-12-12T14:26:26Z._
+_Snapshot: `data/card/261213.yml` · 2026-12-13T12:54:25Z._
