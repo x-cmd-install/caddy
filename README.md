@@ -30,7 +30,7 @@ Overall score: **8.6 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
@@ -43,27 +43,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.11.9` (2026-11-05)
-- **Last commit**: 2026-12-18
+- **Last commit**: 2026-12-19
 - **Assets in release**: 129
 
 ## Popularity
 
-- **Stars**: 80,229 · **Forks**: 5,441 · **Open issues**: 4,778 · **Contributors**: 494
+- **Stars**: 80,260 · **Forks**: 5,445 · **Open issues**: 4,778 · **Contributors**: 495
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 2603 · **Open PRs**: 143 · **Closed issues**: 4540 · **Open issues**: 238 · **Commits**: 2898
+- **Releases**: 140 · **Merged PRs**: 2604 · **Open PRs**: 147 · **Closed issues**: 4540 · **Open issues**: 238 · **Commits**: 2899
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 5 | 64 | 4 | 33 | 5 |
-| last60d | 2026-10-20 | 2 | 73 | 86 | 33 | 49 | 118 |
-| 90d | 2026-09-20 | 4 | 149 | 106 | 92 | 62 | 207 |
-| last180d | 2026-06-22 | 4 | 243 | 117 | 137 | 71 | 283 |
-| 360d | 2025-12-24 | 9 | 395 | 128 | 265 | 87 | 485 |
-| last720d | 2024-12-29 | 19 | 583 | 141 | 569 | 152 | 726 |
+| 30d | 2026-11-20 | 0 | 6 | 66 | 4 | 32 | 6 |
+| last60d | 2026-10-21 | 2 | 72 | 90 | 31 | 49 | 119 |
+| 90d | 2026-09-21 | 4 | 148 | 109 | 91 | 62 | 208 |
+| last180d | 2026-06-23 | 4 | 244 | 121 | 136 | 70 | 284 |
+| 360d | 2025-12-25 | 9 | 395 | 132 | 264 | 87 | 486 |
+| last720d | 2024-12-30 | 19 | 583 | 145 | 569 | 152 | 727 |
 
 ## Release assets
 
@@ -208,4 +208,4 @@ Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261219.yml` · 2026-12-19T04:43:33Z._
+_Snapshot: `data/card/261220.yml` · 2026-12-20T04:31:51Z._

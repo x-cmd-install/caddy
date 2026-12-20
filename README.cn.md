@@ -30,7 +30,7 @@ x install caddy
 
 评分最低的几项:
 
-- **Code-Review** (3/10) — Found 9/30 approved changesets -- score normalized to 3
+- **Code-Review** (3/10) — Found 10/30 approved changesets -- score normalized to 3
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
@@ -43,27 +43,27 @@ x install caddy
 ## 发布
 
 - **最新版本**: `v2.11.9` (2026-11-05)
-- **最近提交**: 2026-12-18
+- **最近提交**: 2026-12-19
 - **Release 含资产**: 129 个
 
 ## 流行度
 
-- **Star**: 80,229 · **Fork**: 5,441 · **开放 issue**: 4,778 · **贡献者**: 494
+- **Star**: 80,260 · **Fork**: 5,445 · **开放 issue**: 4,778 · **贡献者**: 495
 
 ## 累计统计
 
-- **发布数**: 140 · **已合并 PR**: 2603 · **开放 PR**: 143 · **已关闭 issue**: 4540 · **开放 issue**: 238 · **提交数**: 2898
+- **发布数**: 140 · **已合并 PR**: 2604 · **开放 PR**: 147 · **已关闭 issue**: 4540 · **开放 issue**: 238 · **提交数**: 2899
 
 ## 最近活动
 
 | 时间窗口 | 起始 | 发布 | 已合并 PR | 开放 PR | 已关闭 issue | 开放 issue | 提交 |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-19 | 0 | 5 | 64 | 4 | 33 | 5 |
-| last60d | 2026-10-20 | 2 | 73 | 86 | 33 | 49 | 118 |
-| 90d | 2026-09-20 | 4 | 149 | 106 | 92 | 62 | 207 |
-| last180d | 2026-06-22 | 4 | 243 | 117 | 137 | 71 | 283 |
-| 360d | 2025-12-24 | 9 | 395 | 128 | 265 | 87 | 485 |
-| last720d | 2024-12-29 | 19 | 583 | 141 | 569 | 152 | 726 |
+| 30d | 2026-11-20 | 0 | 6 | 66 | 4 | 32 | 6 |
+| last60d | 2026-10-21 | 2 | 72 | 90 | 31 | 49 | 119 |
+| 90d | 2026-09-21 | 4 | 148 | 109 | 91 | 62 | 208 |
+| last180d | 2026-06-23 | 4 | 244 | 121 | 136 | 70 | 284 |
+| 360d | 2025-12-25 | 9 | 395 | 132 | 264 | 87 | 486 |
+| last720d | 2024-12-30 | 19 | 583 | 145 | 569 | 152 | 727 |
 
 ## Release 资产
 
@@ -208,4 +208,4 @@ caddy 的安装元数据由 [x-cmd/install](https://github.com/x-cmd/install) �
 
 本页面的数据（card / loc / scorecard / release）由 [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) 自动采集，每日重新生成。**安装行为**（版本选择、平台差异、依赖处理）的改进应提交到上游索引。
 
-_数据快照: `data/card/261219.yml` · 2026-12-19T04:43:34Z._
+_数据快照: `data/card/261220.yml` · 2026-12-20T04:31:52Z._
