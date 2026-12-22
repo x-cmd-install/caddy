@@ -1,22 +1,31 @@
-- repo: homebrew
+- repo: raspbian_testing
+  subrepo: main
   srcname: caddy
+  binnames:
+    - caddy
   visiblename: caddy
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: Powerful, enterprise-ready, open source web server with automatic HTTPS
-- repo: openbsd
-  srcname: www/caddy
-  binname: caddy
-  visiblename: www/caddy
-  version: 2.11.9
-  origversion: null
-  status: newest
-  summary: extensible HTTP/1-2-3 web server
+  version: 2.11.4
+  origversion: 2.11.4-2
+  status: outdated
   maintainers:
-    - ports@openbsd.org
+    - team+pkg-go@tracker.debian.org
+    - peymaneh@posteo.net
   categories:
-    - www
+    - misc
+- repo: devuan_unstable
+  subrepo: unstable/main
+  srcname: caddy
+  binnames:
+    - caddy
+  visiblename: caddy
+  version: 2.11.4
+  origversion: 2.11.4-2
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - peymaneh@posteo.net
+  categories:
+    - misc
 - repo: alpine_3_23
   subrepo: community
   srcname: caddy
@@ -132,18 +141,6 @@
   summary: Fast, multi-platform web server with automatic HTTPS (OpenRC init scripts)
   maintainers:
     - michal@polanski.me
-  licenses:
-    - Apache-2.0
-- repo: aur
-  srcname: caddy-git
-  binname: caddy-git
-  visiblename: caddy-git
-  version: 20241022.eaaa2e587
-  origversion: 20241022.eaaa2e587-1
-  status: rolling
-  summary: HTTP/2 Web Server with Automatic HTTPS
-  maintainers:
-    - vesath@aur
   licenses:
     - Apache-2.0
 - repo: alpine_edge
@@ -243,9 +240,9 @@
   srcname: caddy-cloudflare-l4
   binname: caddy-cloudflare-l4
   visiblename: caddy-cloudflare-l4
-  version: 2.11.4.0.2.4.0.1.1
-  origversion: 2.11.4.0.2.4.0.1.1-1
-  status: outdated
+  version: 2.11.9.0.2.4.0.1.3
+  origversion: 2.11.9.0.2.4.0.1.3-1
+  status: incorrect
   summary: Caddy web server with plugins (Cloudflare DNS, L4)
   maintainers:
     - fermino@aur
@@ -273,6 +270,18 @@
   summary: Fast web server with automatic HTTPS with ratelimit support
   maintainers:
     - graysky@aur
+  licenses:
+    - Apache-2.0
+- repo: aur
+  srcname: caddy-git
+  binname: caddy-git
+  visiblename: caddy-git
+  version: 20241022.eaaa2e587
+  origversion: 20241022.eaaa2e587-1
+  status: rolling
+  summary: HTTP/2 Web Server with Automatic HTTPS
+  maintainers:
+    - vesath@aur
   licenses:
     - Apache-2.0
 - repo: aur
@@ -305,7 +314,7 @@
   binname: caddy
   visiblename: caddy
   version: 2.11.9
-  origversion: 2.11.9-r0
+  origversion: 2.11.9-r1
   status: newest
   summary: Extensible HTTP server with automatic HTTPS
   licenses:
@@ -316,7 +325,7 @@
   binname: caddy-bashcomp
   visiblename: caddy-bashcomp
   version: 2.11.9
-  origversion: 2.11.9-r0
+  origversion: 2.11.9-r1
   status: newest
   summary: Extensible HTTP server with automatic HTTPS (bash completions)
   licenses:
@@ -327,7 +336,7 @@
   binname: caddy-dinit
   visiblename: caddy-dinit
   version: 2.11.9
-  origversion: 2.11.9-r0
+  origversion: 2.11.9-r1
   status: newest
   summary: Extensible HTTP server with automatic HTTPS (service files)
   licenses:
@@ -338,7 +347,7 @@
   binname: caddy-fishcomp
   visiblename: caddy-fishcomp
   version: 2.11.9
-  origversion: 2.11.9-r0
+  origversion: 2.11.9-r1
   status: newest
   summary: Extensible HTTP server with automatic HTTPS (fish completions)
   licenses:
@@ -349,7 +358,7 @@
   binname: caddy-zshcomp
   visiblename: caddy-zshcomp
   version: 2.11.9
-  origversion: 2.11.9-r0
+  origversion: 2.11.9-r1
   status: newest
   summary: Extensible HTTP server with automatic HTTPS (zsh completions)
   licenses:
@@ -377,20 +386,6 @@
     - misc
 - repo: debian_unstable
   subrepo: sid/main
-  srcname: caddy
-  binnames:
-    - caddy
-  visiblename: caddy
-  version: 2.11.4
-  origversion: 2.11.4-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - peymaneh@posteo.net
-  categories:
-    - misc
-- repo: devuan_unstable
-  subrepo: unstable/main
   srcname: caddy
   binnames:
     - caddy
@@ -487,17 +482,6 @@
     - adamw@freebsd.org
   categories:
     - www
-- repo: manjaro_unstable
-  subrepo: extra
-  srcname: caddy
-  binname: caddy
-  visiblename: caddy
-  version: 2.11.7
-  origversion: 2.11.7-1
-  status: outdated
-  summary: Fast web server with automatic HTTPS
-  licenses:
-    - Apache-2.0
 - repo: gentoo
   srcname: www-servers/caddy
   visiblename: www-servers/caddy
@@ -570,6 +554,13 @@
   origversion: null
   status: newest
   summary: Powerful, enterprise-ready, open source web server with automatic HTTPS
+- repo: homebrew
+  srcname: caddy
+  visiblename: caddy
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: Powerful, enterprise-ready, open source web server with automatic HTTPS
 - repo: kali_rolling
   subrepo: main
   srcname: caddy
@@ -603,6 +594,19 @@
     - CC0-1.0
   categories:
     - www-servers
+- repo: nix_stable_26_05
+  srcname: caddy
+  visiblename: caddy
+  version: 2.11.7
+  origversion: null
+  status: outdated
+  summary: Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
+  maintainers:
+    - ysun@hey.com
+    - techknowlogick@gitea.com
+    - xiaoyin_c@qq.com
+  licenses:
+    - Apache-2.0
 - repo: liguros_develop
   srcname: www-servers/caddy
   visiblename: www-servers/caddy
@@ -697,6 +701,17 @@
   summary: Fast web server with automatic HTTPS
   licenses:
     - Apache-2.0
+- repo: manjaro_unstable
+  subrepo: extra
+  srcname: caddy
+  binname: caddy
+  visiblename: caddy
+  version: 2.11.7
+  origversion: 2.11.7-1
+  status: outdated
+  summary: Fast web server with automatic HTTPS
+  licenses:
+    - Apache-2.0
 - repo: nix_stable_25_11
   srcname: caddy
   visiblename: caddy
@@ -706,19 +721,6 @@
   summary: Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
   maintainers:
     - brightone@protonmail.com
-    - ysun@hey.com
-    - techknowlogick@gitea.com
-    - xiaoyin_c@qq.com
-  licenses:
-    - Apache-2.0
-- repo: nix_stable_26_05
-  srcname: caddy
-  visiblename: caddy
-  version: 2.11.7
-  origversion: null
-  status: outdated
-  summary: Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
-  maintainers:
     - ysun@hey.com
     - techknowlogick@gitea.com
     - xiaoyin_c@qq.com
@@ -750,6 +752,18 @@
     - xiaoyin_c@qq.com
   licenses:
     - Apache-2.0
+- repo: openbsd
+  srcname: www/caddy
+  binname: caddy
+  visiblename: www/caddy
+  version: 2.11.9
+  origversion: null
+  status: newest
+  summary: extensible HTTP/1-2-3 web server
+  maintainers:
+    - ports@openbsd.org
+  categories:
+    - www
 - repo: opensuse_tumbleweed
   subrepo: src-oss
   srcname: caddy
@@ -769,20 +783,6 @@
     - Apache-2.0
   categories:
     - Productivity/Networking/Web/Proxy
-- repo: raspbian_testing
-  subrepo: main
-  srcname: caddy
-  binnames:
-    - caddy
-  visiblename: caddy
-  version: 2.11.4
-  origversion: 2.11.4-2
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - peymaneh@posteo.net
-  categories:
-    - misc
 - repo: scoop
   subrepo: main
   binname: caddy
@@ -912,22 +912,23 @@
   summary: open source web server
   licenses:
     - Apache License 2.0
-- repo: nix_stable_24_11
+- repo: raspbian_oldstable
+  subrepo: main
   srcname: caddy
+  binnames:
+    - caddy
   visiblename: caddy
-  version: 2.8.4
-  origversion: null
+  version: 2.6.2
+  origversion: 2.6.2-5+deb12u1
   status: outdated
-  summary: Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
   maintainers:
-    - brightone@protonmail.com
-    - nix@emilylange.de
-    - techknowlogick@gitea.com
-  licenses:
-    - Apache-2.0
+    - team+pkg-go@tracker.debian.org
+    - peymaneh@posteo.net
+  categories:
+    - misc
   vulnerable: true
-- repo: parrot
-  subrepo: parrot-updates/main
+- repo: raspbian_stable
+  subrepo: main
   srcname: caddy
   binnames:
     - caddy
@@ -1174,21 +1175,6 @@
     - GPL3
   vulnerable: true
 - repo: debian_12
-  subrepo: bookworm-security/main
-  srcname: caddy
-  binnames:
-    - caddy
-  visiblename: caddy
-  version: 2.6.2
-  origversion: 2.6.2-5+deb12u1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - peymaneh@posteo.net
-  categories:
-    - misc
-  vulnerable: true
-- repo: debian_12
   subrepo: bookworm/main
   srcname: caddy
   binnames:
@@ -1203,8 +1189,23 @@
   categories:
     - misc
   vulnerable: true
+- repo: debian_12
+  subrepo: bookworm-security/main
+  srcname: caddy
+  binnames:
+    - caddy
+  visiblename: caddy
+  version: 2.6.2
+  origversion: 2.6.2-5+deb12u1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - peymaneh@posteo.net
+  categories:
+    - misc
+  vulnerable: true
 - repo: debian_13
-  subrepo: trixie-security/main
+  subrepo: trixie/main
   srcname: caddy
   binnames:
     - caddy
@@ -1219,7 +1220,7 @@
     - misc
   vulnerable: true
 - repo: debian_13
-  subrepo: trixie/main
+  subrepo: trixie-security/main
   srcname: caddy
   binnames:
     - caddy
@@ -1339,34 +1340,6 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: opensuse_leap_15_6
-  subrepo: updates/backports
-  srcname: caddy
-  visiblename: caddy
-  version: 2.9.1
-  origversion: 2.9.1-bp156.3.6.1
-  status: legacy
-  summary: Fast, multi-platform web server with automatic HTTPS
-  licenses:
-    - Apache-2.0
-  categories:
-    - Productivity/Networking/Web/Proxy
-  vulnerable: true
-- repo: fedora_42
-  subrepo: updates
-  srcname: caddy
-  binnames:
-    - caddy
-  visiblename: caddy
-  version: 2.10.0
-  origversion: 2.10.0-1.fc42
-  status: outdated
-  summary: Web server with automatic HTTPS
-  licenses:
-    - Apache-2.0 AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MPL-2.0
-  categories:
-    - Unspecified
-  vulnerable: true
 - repo: fedora_42
   subrepo: release
   srcname: caddy
@@ -1382,14 +1355,14 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_43
-  subrepo: release
+- repo: fedora_42
+  subrepo: updates
   srcname: caddy
   binnames:
     - caddy
   visiblename: caddy
-  version: 2.10.2
-  origversion: 2.10.2-1.fc43
+  version: 2.10.0
+  origversion: 2.10.0-1.fc42
   status: outdated
   summary: Web server with automatic HTTPS
   licenses:
@@ -1412,14 +1385,14 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: fedora_44
+- repo: fedora_43
   subrepo: release
   srcname: caddy
   binnames:
     - caddy
   visiblename: caddy
   version: 2.10.2
-  origversion: 2.10.2-5.fc44
+  origversion: 2.10.2-1.fc43
   status: outdated
   summary: Web server with automatic HTTPS
   licenses:
@@ -1442,19 +1415,20 @@
   categories:
     - Unspecified
   vulnerable: true
-- repo: nix_stable_24_05
+- repo: fedora_44
+  subrepo: release
   srcname: caddy
+  binnames:
+    - caddy
   visiblename: caddy
-  version: 2.7.6
-  origversion: null
+  version: 2.10.2
+  origversion: 2.10.2-5.fc44
   status: outdated
-  summary: Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
-  maintainers:
-    - brightone@protonmail.com
-    - nix@emilylange.de
-    - techknowlogick@gitea.com
+  summary: Web server with automatic HTTPS
   licenses:
-    - Apache-2.0
+    - Apache-2.0 AND BSD-1-Clause AND BSD-2-Clause AND BSD-2-Clause-Views AND BSD-3-Clause AND CC0-1.0 AND ISC AND MIT AND MPL-2.0
+  categories:
+    - Unspecified
   vulnerable: true
 - repo: gentoo
   srcname: www-servers/caddy
@@ -1475,6 +1449,21 @@
     - CC0-1.0
   categories:
     - www-servers
+  vulnerable: true
+- repo: ubuntu_25_04
+  subrepo: plucky/universe
+  srcname: caddy
+  binnames:
+    - caddy
+  visiblename: caddy
+  version: 2.6.2
+  origversion: 2.6.2-9
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - peymaneh@posteo.net
+  categories:
+    - universe/misc
   vulnerable: true
 - repo: liguros_stable
   srcname: www-servers/caddy
@@ -1576,6 +1565,34 @@
   categories:
     - www-servers
   vulnerable: true
+- repo: nix_stable_24_05
+  srcname: caddy
+  visiblename: caddy
+  version: 2.7.6
+  origversion: null
+  status: outdated
+  summary: Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
+  maintainers:
+    - brightone@protonmail.com
+    - nix@emilylange.de
+    - techknowlogick@gitea.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
+- repo: nix_stable_24_11
+  srcname: caddy
+  visiblename: caddy
+  version: 2.8.4
+  origversion: null
+  status: outdated
+  summary: Fast and extensible multi-platform HTTP/1-2-3 web server with automatic HTTPS
+  maintainers:
+    - brightone@protonmail.com
+    - nix@emilylange.de
+    - techknowlogick@gitea.com
+  licenses:
+    - Apache-2.0
+  vulnerable: true
 - repo: nix_stable_25_05
   srcname: caddy
   visiblename: caddy
@@ -1591,18 +1608,20 @@
   licenses:
     - Apache-2.0
   vulnerable: true
-- repo: opensuse_leap_15_5
-  subrepo: main/oss
+- repo: pureos_landing
+  subrepo: landing/main
   srcname: caddy
+  binnames:
+    - caddy
   visiblename: caddy
-  version: 2.6.3
-  origversion: 2.6.3-bp155.1.8
-  status: legacy
-  summary: Fast, multi-platform web server with automatic HTTPS
-  licenses:
-    - Apache-2.0
+  version: 2.6.2
+  origversion: 2.6.2-12+deb13u1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - peymaneh@posteo.net
   categories:
-    - Productivity/Networking/Web/Proxy
+    - httpd
   vulnerable: true
 - repo: opensuse_leap_15_5
   subrepo: updates/backports
@@ -1611,6 +1630,19 @@
   version: 2.8.4
   origversion: 2.8.4-bp155.2.3.1
   status: outdated
+  summary: Fast, multi-platform web server with automatic HTTPS
+  licenses:
+    - Apache-2.0
+  categories:
+    - Productivity/Networking/Web/Proxy
+  vulnerable: true
+- repo: opensuse_leap_15_5
+  subrepo: main/oss
+  srcname: caddy
+  visiblename: caddy
+  version: 2.6.3
+  origversion: 2.6.3-bp155.1.8
+  status: legacy
   summary: Fast, multi-platform web server with automatic HTTPS
   licenses:
     - Apache-2.0
@@ -1644,6 +1676,19 @@
     - Productivity/Networking/Web/Proxy
   vulnerable: true
 - repo: opensuse_leap_15_6
+  subrepo: updates/backports
+  srcname: caddy
+  visiblename: caddy
+  version: 2.9.1
+  origversion: 2.9.1-bp156.3.6.1
+  status: legacy
+  summary: Fast, multi-platform web server with automatic HTTPS
+  licenses:
+    - Apache-2.0
+  categories:
+    - Productivity/Networking/Web/Proxy
+  vulnerable: true
+- repo: opensuse_leap_15_6
   subrepo: main/oss
   srcname: caddy
   visiblename: caddy
@@ -1655,6 +1700,21 @@
     - Apache-2.0
   categories:
     - Productivity/Networking/Web/Proxy
+  vulnerable: true
+- repo: parrot
+  subrepo: parrot-updates/main
+  srcname: caddy
+  binnames:
+    - caddy
+  visiblename: caddy
+  version: 2.6.2
+  origversion: 2.6.2-12+deb13u1
+  status: outdated
+  maintainers:
+    - team+pkg-go@tracker.debian.org
+    - peymaneh@posteo.net
+  categories:
+    - misc
   vulnerable: true
 - repo: parrot
   subrepo: parrot/main
@@ -1710,51 +1770,6 @@
   categories:
     - www
   vulnerable: true
-- repo: pureos_landing
-  subrepo: landing/main
-  srcname: caddy
-  binnames:
-    - caddy
-  visiblename: caddy
-  version: 2.6.2
-  origversion: 2.6.2-12+deb13u1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - peymaneh@posteo.net
-  categories:
-    - httpd
-  vulnerable: true
-- repo: raspbian_oldstable
-  subrepo: main
-  srcname: caddy
-  binnames:
-    - caddy
-  visiblename: caddy
-  version: 2.6.2
-  origversion: 2.6.2-5+deb12u1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - peymaneh@posteo.net
-  categories:
-    - misc
-  vulnerable: true
-- repo: raspbian_stable
-  subrepo: main
-  srcname: caddy
-  binnames:
-    - caddy
-  visiblename: caddy
-  version: 2.6.2
-  origversion: 2.6.2-12+deb13u1
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - peymaneh@posteo.net
-  categories:
-    - misc
-  vulnerable: true
 - repo: rosa_13
   subrepo: contrib/release
   srcname: caddy
@@ -1795,21 +1810,6 @@
   visiblename: caddy
   version: 2.6.2
   origversion: 2.6.2-6
-  status: outdated
-  maintainers:
-    - team+pkg-go@tracker.debian.org
-    - peymaneh@posteo.net
-  categories:
-    - universe/misc
-  vulnerable: true
-- repo: ubuntu_25_04
-  subrepo: plucky/universe
-  srcname: caddy
-  binnames:
-    - caddy
-  visiblename: caddy
-  version: 2.6.2
-  origversion: 2.6.2-9
   status: outdated
   maintainers:
     - team+pkg-go@tracker.debian.org
