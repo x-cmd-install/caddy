@@ -14,11 +14,11 @@ x install caddy
 
 ## Code insight
 
-Total: **106,751** lines of code across **439** files in the top 5 languages.
+Total: **109,022** lines of code across **447** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 101,908 | 24,416 | 13,647 | 429 |
+| Go | 104,179 | 24,698 | 13,899 | 437 |
 | Css | 2,827 | 9 | 0 | 1 |
 | Html | 1,995 | 38 | 47 | 4 |
 | Bitbake | 14 | 5 | 3 | 2 |
@@ -26,11 +26,10 @@ Total: **106,751** lines of code across **439** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **8.6 / 10**
+Overall score: **9.1 / 10**
 
 Lowest-scoring checks:
 
-- **Code-Review** (4/10) — Found 14/30 approved changesets -- score normalized to 4
 - **CII-Best-Practices** (2/10) — badge detected: InProgress
 - **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
@@ -43,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v2.11.9` (2026-11-05)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-24
 - **Assets in release**: 129
 
 ## Popularity
 
-- **Stars**: 80,419 · **Forks**: 5,470 · **Open issues**: 4,782 · **Contributors**: 497
+- **Stars**: 80,446 · **Forks**: 5,472 · **Open issues**: 4,783 · **Contributors**: 508
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 2607 · **Open PRs**: 153 · **Closed issues**: 4545 · **Open issues**: 237 · **Commits**: 2903
+- **Releases**: 140 · **Merged PRs**: 2625 · **Open PRs**: 138 · **Closed issues**: 4553 · **Open issues**: 230 · **Commits**: 2921
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-24 | 0 | 9 | 66 | 7 | 30 | 9 |
-| last60d | 2026-10-25 | 2 | 71 | 96 | 34 | 47 | 114 |
-| 90d | 2026-09-25 | 4 | 147 | 112 | 91 | 60 | 200 |
-| last180d | 2026-06-27 | 4 | 246 | 126 | 140 | 68 | 288 |
-| 360d | 2025-12-29 | 9 | 397 | 137 | 267 | 86 | 488 |
-| last720d | 2025-01-03 | 18 | 584 | 151 | 572 | 151 | 727 |
+| 30d | 2026-11-25 | 0 | 18 | 58 | 10 | 27 | 27 |
+| last60d | 2026-10-26 | 2 | 87 | 81 | 40 | 42 | 132 |
+| 90d | 2026-09-26 | 4 | 164 | 98 | 98 | 54 | 218 |
+| last180d | 2026-06-28 | 4 | 264 | 111 | 147 | 61 | 306 |
+| 360d | 2025-12-30 | 9 | 415 | 122 | 275 | 79 | 506 |
+| last720d | 2025-01-04 | 18 | 601 | 136 | 577 | 144 | 745 |
 
 ## Release assets
 
@@ -199,25 +198,6 @@ Lowest-scoring checks:
 | [caddy_2.11.9_windows_arm64.zip](https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_arm64.zip) | 15.7 MiB | `native/win/arm64` |
 | [caddy_2.11.9_windows_arm64.zip.sig](https://github.com/caddyserver/caddy/releases/download/v2.11.9/caddy_2.11.9_windows_arm64.zip.sig) | 96 B | `native/win/arm64` |
 
-## Distribution status
-
-Reported by **147** distros on [repology.org](https://repology.org/project/caddy). **40** are ✅ on the latest upstream release, **85** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Debian unstable | `2.11.4` | ⚠️ outdated |
-| Debian 14 | `2.11.4` | ⚠️ outdated |
-| Debian 13 | `2.6.2` | ⚠️ outdated |
-| Ubuntu 26.04 LTS | `2.6.2` | ⚠️ outdated |
-| Ubuntu 24.04 LTS | `2.6.2` | ⚠️ outdated |
-| Arch | `2.11.7` | ⚠️ outdated |
-| Homebrew | `2.11.9` | ✅ latest |
-| Fedora rawhide | `2.11.9` | ✅ latest |
-| Nix unstable | `2.11.9` | ✅ latest |
-| Void | `2.11.9` | ✅ latest |
-| Alpine edge | `2.11.9` | ✅ latest |
-| openSUSE Tumbleweed | `2.11.4` | ⚠️ outdated |
-
 ## Improve this data
 
 Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `caddy` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -227,4 +207,4 @@ Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261224.yml` · 2026-12-24T05:41:01Z._
+_Snapshot: `data/card/261225.yml` · 2026-12-25T05:30:05Z._
