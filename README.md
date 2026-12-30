@@ -14,15 +14,24 @@ x install caddy
 
 ## Code insight
 
-Total: **109,332** lines of code across **448** files in the top 5 languages.
+Total: **110,242** lines of code across **452** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 104,489 | 24,728 | 13,922 | 438 |
+| Go | 104,835 | 25,606 | 13,947 | 442 |
 | Css | 2,827 | 9 | 0 | 1 |
-| Html | 1,995 | 38 | 47 | 4 |
+| Html | 2,559 | 38 | 44 | 4 |
 | Bitbake | 14 | 5 | 3 | 2 |
 | Php | 3 | 0 | 0 | 3 |
+
+## OpenSSF Scorecard
+
+Overall score: **8.9 / 10**
+
+Lowest-scoring checks:
+
+- **CII-Best-Practices** (2/10) — badge detected: InProgress
+- **Branch-Protection** (4/10) — branch protection is not maximal on development and all release branches
 
 ## Source
 
@@ -33,27 +42,27 @@ Total: **109,332** lines of code across **448** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v2.11.9` (2026-11-05)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 129
 
 ## Popularity
 
-- **Stars**: 80,581 · **Forks**: 5,489 · **Open issues**: 4,788 · **Contributors**: 509
+- **Stars**: 80,609 · **Forks**: 5,491 · **Open issues**: 4,788 · **Contributors**: 517
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 2629 · **Open PRs**: 129 · **Closed issues**: 4562 · **Open issues**: 226 · **Commits**: 2927
+- **Releases**: 140 · **Merged PRs**: 2651 · **Open PRs**: 118 · **Closed issues**: 4570 · **Open issues**: 218 · **Commits**: 2949
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-29 | 0 | 22 | 58 | 12 | 22 | 32 |
-| last60d | 2026-10-30 | 2 | 84 | 81 | 36 | 39 | 102 |
-| 90d | 2026-09-30 | 4 | 162 | 96 | 99 | 52 | 197 |
-| last180d | 2026-07-02 | 4 | 265 | 106 | 151 | 60 | 310 |
-| 360d | 2026-01-03 | 9 | 417 | 116 | 279 | 78 | 504 |
-| last720d | 2025-01-08 | 18 | 602 | 127 | 579 | 141 | 751 |
+| 30d | 2026-11-30 | 0 | 35 | 53 | 16 | 17 | 54 |
+| last60d | 2026-10-31 | 2 | 101 | 74 | 41 | 34 | 124 |
+| 90d | 2026-10-01 | 4 | 181 | 89 | 102 | 47 | 219 |
+| last180d | 2026-07-03 | 4 | 284 | 99 | 157 | 54 | 332 |
+| 360d | 2026-01-04 | 9 | 439 | 106 | 285 | 72 | 526 |
+| last720d | 2025-01-09 | 17 | 622 | 116 | 585 | 135 | 769 |
 
 ## Release assets
 
@@ -198,4 +207,4 @@ Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261229.yml` · 2026-12-29T06:44:35Z._
+_Snapshot: `data/card/261230.yml` · 2026-12-30T05:49:01Z._
