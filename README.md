@@ -14,11 +14,11 @@ x install caddy
 
 ## Code insight
 
-Total: **114,803** lines of code across **469** files in the top 5 languages.
+Total: **115,616** lines of code across **469** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Go | 109,396 | 26,410 | 14,356 | 459 |
+| Go | 110,209 | 26,474 | 14,437 | 459 |
 | Css | 2,827 | 9 | 0 | 1 |
 | Html | 2,559 | 38 | 44 | 4 |
 | Bitbake | 14 | 5 | 3 | 2 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 80,678 · **Forks**: 5,498 · **Open issues**: 4,791 · **Contributors**: 543
+- **Stars**: 80,696 · **Forks**: 5,502 · **Open issues**: 4,791 · **Contributors**: 548
 
 ## Totals (cumulative)
 
-- **Releases**: 140 · **Merged PRs**: 2709 · **Open PRs**: 77 · **Closed issues**: 4601 · **Open issues**: 190 · **Commits**: 3007
+- **Releases**: 140 · **Merged PRs**: 2715 · **Open PRs**: 85 · **Closed issues**: 4607 · **Open issues**: 184 · **Commits**: 3013
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 65 | 40 | 21 | 12 | 112 |
-| last60d | 2026-11-02 | 2 | 133 | 47 | 53 | 24 | 182 |
-| 90d | 2026-10-03 | 3 | 222 | 55 | 112 | 32 | 277 |
-| last180d | 2026-07-05 | 4 | 337 | 62 | 174 | 38 | 390 |
-| 360d | 2026-01-06 | 9 | 493 | 66 | 301 | 55 | 584 |
-| last720d | 2025-01-11 | 17 | 680 | 75 | 607 | 111 | 825 |
+| 30d | 2026-12-03 | 0 | 65 | 52 | 23 | 7 | 118 |
+| last60d | 2026-11-03 | 2 | 132 | 58 | 54 | 19 | 188 |
+| 90d | 2026-10-04 | 2 | 223 | 63 | 116 | 26 | 283 |
+| last180d | 2026-07-06 | 4 | 342 | 70 | 179 | 33 | 396 |
+| 360d | 2026-01-07 | 8 | 499 | 74 | 306 | 50 | 590 |
+| last720d | 2025-01-12 | 17 | 686 | 83 | 612 | 106 | 831 |
 
 ## Release assets
 
@@ -207,4 +207,4 @@ Install metadata for caddy lives in the [x-cmd/install](https://github.com/x-cmd
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:13:48Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:40:44Z._
